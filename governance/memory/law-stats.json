@@ -1,11 +1,6 @@
 {
   "cycles": [
     {
-      "ts": "2026-11-05T00:24:05.162Z",
-      "totalFired": 1,
-      "riskScore": "0.244"
-    },
-    {
       "ts": "2026-11-05T06:15:10.106Z",
       "totalFired": 1,
       "riskScore": "0.244"
@@ -499,15 +494,15 @@
       "ts": "2026-11-30T00:26:45.520Z",
       "totalFired": 1,
       "riskScore": "0.244"
+    },
+    {
+      "ts": "2026-11-30T06:22:38.070Z",
+      "totalFired": 1,
+      "riskScore": "0.244"
     }
   ],
   "lawFireCounts": {
     "TOPOLOGY_INTEGRITY.TOPOLOGY_FILE_COUNT_DRIFT_ALERT": [
-      {
-        "ts": "2026-11-05T00:24:05.162Z",
-        "count": 2,
-        "riskScore": "0.244"
-      },
       {
         "ts": "2026-11-05T06:15:10.106Z",
         "count": 2,
@@ -1000,6 +995,11 @@
       },
       {
         "ts": "2026-11-30T00:26:45.520Z",
+        "count": 2,
+        "riskScore": "0.244"
+      },
+      {
+        "ts": "2026-11-30T06:22:38.070Z",
         "count": 2,
         "riskScore": "0.244"
       }

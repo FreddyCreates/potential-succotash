@@ -1,9 +1,9 @@
 # 🌐 Atlas Governance Cycle Report
 
-**Generated:** 2026-11-30T00:26:45.530Z
+**Generated:** 2026-11-30T06:22:38.080Z
 **Decision:** ✅ ALLOW
 **Risk Score:** 25.0%  _(block threshold: 38%  |  escalate: 62%)_
-**Events Processed:** 834
+**Events Processed:** 835
 **Laws Fired:** 1
 
 ## Domain Pipeline Results
