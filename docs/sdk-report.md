@@ -1,6 +1,6 @@
 # 📦 organism-sdk-bot — SDK Reference
 
-**Generated:** 2026-12-04T06:05:29.122Z
+**Generated:** 2026-12-11T06:06:33.427Z
 **Total SDKs:** 18
 **Publishable:** 18
 
