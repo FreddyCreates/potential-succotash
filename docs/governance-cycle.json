@@ -1,9 +1,9 @@
 {
-  "id": "cycle-2026-12-19T12:10:07.013Z",
-  "generated": "2026-12-19T12:10:07.013Z",
+  "id": "cycle-2026-12-19T18:08:14.837Z",
+  "generated": "2026-12-19T18:08:14.837Z",
   "decision": "ALLOW",
   "riskScore": 0.25,
-  "eventCount": 912,
+  "eventCount": 913,
   "lawsFired": 1,
   "forbids": 0,
   "warnings": 1,
@@ -18,7 +18,7 @@
       "riskScore": 0.05,
       "status": "pass",
       "branchDecision": "ALLOW",
-      "ranAt": "2026-12-19T12:10:06.997Z"
+      "ranAt": "2026-12-19T18:08:14.822Z"
     },
     "security": {
       "domain": "security",
@@ -29,7 +29,7 @@
       "riskScore": 0.05,
       "status": "pass",
       "branchDecision": "ALLOW",
-      "ranAt": "2026-12-19T12:10:06.997Z"
+      "ranAt": "2026-12-19T18:08:14.822Z"
     },
     "learning": {
       "domain": "learning",
@@ -40,7 +40,7 @@
       "riskScore": 0.05,
       "status": "pass",
       "branchDecision": "ALLOW",
-      "ranAt": "2026-12-19T12:10:06.997Z"
+      "ranAt": "2026-12-19T18:08:14.822Z"
     },
     "economy": {
       "domain": "economy",
@@ -51,7 +51,7 @@
       "riskScore": 0.05,
       "status": "pass",
       "branchDecision": "ALLOW",
-      "ranAt": "2026-12-19T12:10:06.997Z"
+      "ranAt": "2026-12-19T18:08:14.822Z"
     },
     "topology": {
       "domain": "topology",
@@ -62,18 +62,18 @@
       "riskScore": 0.25,
       "status": "warned",
       "branchDecision": "ALLOW",
-      "ranAt": "2026-12-19T12:10:06.997Z"
+      "ranAt": "2026-12-19T18:08:14.822Z"
     },
     "meta": {
       "domain": "meta",
       "pipelineId": "pipeline://governance/meta_cycle",
-      "eventCount": 906,
+      "eventCount": 907,
       "forbidCount": 0,
       "warnCount": 0,
       "riskScore": 0.05,
       "status": "pass",
       "branchDecision": "ALLOW",
-      "ranAt": "2026-12-19T12:10:06.997Z"
+      "ranAt": "2026-12-19T18:08:14.822Z"
     },
     "general": {
       "domain": "general",
@@ -84,7 +84,7 @@
       "riskScore": 0.05,
       "status": "pass",
       "branchDecision": "ALLOW",
-      "ranAt": "2026-12-19T12:10:06.997Z"
+      "ranAt": "2026-12-19T18:08:14.822Z"
     }
   }
 }
