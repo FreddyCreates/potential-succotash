@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-17T05:02:47.749Z",
+  "generated": "2026-12-24T05:02:49.307Z",
   "bot": "organism-crawler-bot",
   "summary": {
     "totalFiles": 1547,
-    "totalBytes": 18929705,
-    "totalKB": 18486,
+    "totalBytes": 19014295,
+    "totalKB": 18569,
     "sections": 29,
     "langCounts": {
       "YAML": 28,
@@ -24,10 +24,10 @@
     },
     "langBytes": {
       "YAML": 97562,
-      "Other": 4384641,
+      "Other": 4380471,
       "CSV": 409489,
       "Markdown": 585328,
-      "JSON": 3669043,
+      "JSON": 3757803,
       "CSS": 33226,
       "JavaScript": 5385481,
       "Shell": 41729,
@@ -92,7 +92,7 @@
     {
       "name": "docs",
       "files": 169,
-      "bytes": 4423545,
+      "bytes": 4419375,
       "dirs": 3,
       "topLanguage": "Other"
     },
@@ -141,7 +141,7 @@
     {
       "name": "governance",
       "files": 38,
-      "bytes": 3194774,
+      "bytes": 3283534,
       "dirs": 10,
       "topLanguage": "Other"
     },
