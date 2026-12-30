@@ -1,5 +1,5 @@
 {
-  "evaluated": "2026-12-30T06:13:54.706Z",
+  "evaluated": "2026-12-30T12:11:42.152Z",
   "lawFiles": [
     "bot-fleet.cpl-l",
     "economy.cpl-l",
@@ -7,7 +7,7 @@
     "meta.cpl-l",
     "topology.cpl-l"
   ],
-  "totalLawChecks": 966,
+  "totalLawChecks": 967,
   "totalFired": 1,
   "riskScore": "0.244",
   "decisions": [
@@ -19,7 +19,7 @@
       "event": "evt-2026-05-03T04-50-47-185Z-006",
       "entity": "atlas://bot/organism-crawler-bot",
       "domain": "topology",
-      "ts": "2026-12-30T06:13:54.706Z"
+      "ts": "2026-12-30T12:11:42.152Z"
     },
     {
       "lawSetId": "TOPOLOGY_INTEGRITY",
@@ -29,7 +29,7 @@
       "event": "evt-2026-05-03T04-50-47-185Z-006",
       "entity": "atlas://bot/organism-crawler-bot",
       "domain": "topology",
-      "ts": "2026-12-30T06:13:54.706Z"
+      "ts": "2026-12-30T12:11:42.152Z"
     }
   ],
   "activeForbids": [],
@@ -42,7 +42,7 @@
       "event": "evt-2026-05-03T04-50-47-185Z-006",
       "entity": "atlas://bot/organism-crawler-bot",
       "domain": "topology",
-      "ts": "2026-12-30T06:13:54.706Z"
+      "ts": "2026-12-30T12:11:42.152Z"
     }
   ],
   "escalations": [],
@@ -55,7 +55,7 @@
       "event": "evt-2026-05-03T04-50-47-185Z-006",
       "entity": "atlas://bot/organism-crawler-bot",
       "domain": "topology",
-      "ts": "2026-12-30T06:13:54.706Z"
+      "ts": "2026-12-30T12:11:42.152Z"
     }
   ]
 }
