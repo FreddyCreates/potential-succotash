@@ -1,6 +1,6 @@
 # 🏛 Casa de Inteligencia — Architecture Map
 
-**Generated:** 2026-12-23T05:11:19.987Z
+**Generated:** 2026-12-30T05:11:19.760Z
 **Bot:** organism-docs-bot 📚
 
 ## System Overview
