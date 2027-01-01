@@ -1,5 +1,5 @@
 {
-  "ranAt": "2027-01-01T00:23:53.973Z",
+  "ranAt": "2027-01-01T06:14:51.785Z",
   "domains": [
     "bot",
     "security",
@@ -19,7 +19,7 @@
       "riskScore": 0.05,
       "status": "pass",
       "branchDecision": "ALLOW",
-      "ranAt": "2027-01-01T00:23:53.972Z"
+      "ranAt": "2027-01-01T06:14:51.785Z"
     },
     "security": {
       "domain": "security",
@@ -30,7 +30,7 @@
       "riskScore": 0.05,
       "status": "pass",
       "branchDecision": "ALLOW",
-      "ranAt": "2027-01-01T00:23:53.972Z"
+      "ranAt": "2027-01-01T06:14:51.785Z"
     },
     "learning": {
       "domain": "learning",
@@ -41,7 +41,7 @@
       "riskScore": 0.05,
       "status": "pass",
       "branchDecision": "ALLOW",
-      "ranAt": "2027-01-01T00:23:53.972Z"
+      "ranAt": "2027-01-01T06:14:51.785Z"
     },
     "economy": {
       "domain": "economy",
@@ -52,7 +52,7 @@
       "riskScore": 0.05,
       "status": "pass",
       "branchDecision": "ALLOW",
-      "ranAt": "2027-01-01T00:23:53.972Z"
+      "ranAt": "2027-01-01T06:14:51.785Z"
     },
     "topology": {
       "domain": "topology",
@@ -63,18 +63,18 @@
       "riskScore": 0.25,
       "status": "warned",
       "branchDecision": "ALLOW",
-      "ranAt": "2027-01-01T00:23:53.972Z"
+      "ranAt": "2027-01-01T06:14:51.785Z"
     },
     "meta": {
       "domain": "meta",
       "pipelineId": "pipeline://governance/meta_cycle",
-      "eventCount": 956,
+      "eventCount": 957,
       "forbidCount": 0,
       "warnCount": 0,
       "riskScore": 0.05,
       "status": "pass",
       "branchDecision": "ALLOW",
-      "ranAt": "2027-01-01T00:23:53.972Z"
+      "ranAt": "2027-01-01T06:14:51.785Z"
     },
     "general": {
       "domain": "general",
@@ -85,7 +85,7 @@
       "riskScore": 0.05,
       "status": "pass",
       "branchDecision": "ALLOW",
-      "ranAt": "2027-01-01T00:23:53.972Z"
+      "ranAt": "2027-01-01T06:14:51.785Z"
     }
   },
   "overallRisk": 0.25,

@@ -1,12 +1,5 @@
 [
   {
-    "ts": "2026-12-07T06:21:51.753Z",
-    "decision": "ALLOW",
-    "risk": 0.25,
-    "events": 863,
-    "forbids": 0
-  },
-  {
     "ts": "2026-12-07T12:13:07.266Z",
     "decision": "ALLOW",
     "risk": 0.25,
@@ -697,6 +690,13 @@
     "decision": "ALLOW",
     "risk": 0.25,
     "events": 962,
+    "forbids": 0
+  },
+  {
+    "ts": "2027-01-01T06:14:51.804Z",
+    "decision": "ALLOW",
+    "risk": 0.25,
+    "events": 963,
     "forbids": 0
   }
 ]
